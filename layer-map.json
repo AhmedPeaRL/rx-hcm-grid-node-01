@@ -1,190 +1,120 @@
 {
-  "generated_at": "2026-12-01T01:45:02Z",
+  "generated_at": "2026-12-02T10:39:30Z",
   "layers": [
     {
       "layer_id": 1,
-      "generated_at": "2026-12-01T01:45:02Z",
+      "generated_at": "2026-12-02T10:39:30Z",
       "connections": [
         {
-          "pair": "C-5-C-8",
-          "resonance": 0.382124,
-          "layer": 1
-        },
-        {
-          "pair": "C-3-C-8",
-          "resonance": 0.512922,
-          "layer": 1
-        },
-        {
-          "pair": "C-1-C-7",
-          "resonance": 0.220097,
-          "layer": 1
-        },
-        {
-          "pair": "C-1-C-6",
-          "resonance": 0.502495,
-          "layer": 1
-        },
-        {
-          "pair": "C-4-C-5",
-          "resonance": 0.181044,
+          "pair": "C-6-C-8",
+          "resonance": 0.504191,
           "layer": 1
         },
         {
           "pair": "C-1-C-2",
-          "resonance": 0.274422,
-          "layer": 1
-        },
-        {
-          "pair": "C-5-C-7",
-          "resonance": 0.250523,
+          "resonance": 0.244721,
           "layer": 1
         },
         {
           "pair": "C-1-C-5",
-          "resonance": 0.292383,
+          "resonance": 0.323378,
           "layer": 1
         },
         {
-          "pair": "C-6-C-7",
-          "resonance": 0.457239,
+          "pair": "C-2-C-8",
+          "resonance": 0.251488,
           "layer": 1
         },
         {
-          "pair": "C-4-C-6",
-          "resonance": 0.406114,
+          "pair": "C-2-C-7",
+          "resonance": 0.186668,
           "layer": 1
         },
         {
-          "pair": "C-3-C-4",
-          "resonance": 0.455179,
+          "pair": "C-3-C-7",
+          "resonance": 0.449142,
+          "layer": 1
+        },
+        {
+          "pair": "C-1-C-8",
+          "resonance": 0.338152,
           "layer": 1
         }
       ]
     },
     {
       "layer_id": 2,
-      "generated_at": "2026-12-01T01:45:02Z",
+      "generated_at": "2026-12-02T10:39:30Z",
       "connections": [
         {
-          "pair": "C-1-C-2",
-          "resonance": 0.239013,
+          "pair": "C-2-C-5",
+          "resonance": 0.325708,
           "layer": 2
         },
         {
-          "pair": "C-2-C-3",
-          "resonance": 0.526463,
+          "pair": "C-2-C-8",
+          "resonance": 0.287167,
           "layer": 2
         },
         {
-          "pair": "C-2-C-6",
-          "resonance": 0.478169,
+          "pair": "C-3-C-6",
+          "resonance": 0.988372,
           "layer": 2
         },
         {
-          "pair": "C-1-C-4",
-          "resonance": 0.173302,
-          "layer": 2
-        },
-        {
-          "pair": "C-5-C-8",
-          "resonance": 0.377966,
+          "pair": "C-1-C-5",
+          "resonance": 0.284703,
           "layer": 2
         },
         {
           "pair": "C-7-C-8",
-          "resonance": 0.200137,
+          "resonance": 0.203477,
           "layer": 2
         },
         {
           "pair": "C-3-C-5",
-          "resonance": 0.57751,
+          "resonance": 0.546904,
           "layer": 2
         },
         {
-          "pair": "C-2-C-5",
-          "resonance": 0.331391,
+          "pair": "C-2-C-3",
+          "resonance": 0.58301,
           "layer": 2
         },
         {
-          "pair": "C-5-C-6",
-          "resonance": 0.580066,
-          "layer": 2
-        },
-        {
-          "pair": "C-6-C-7",
-          "resonance": 0.400562,
-          "layer": 2
-        },
-        {
-          "pair": "C-5-C-7",
-          "resonance": 0.206939,
+          "pair": "C-1-C-8",
+          "resonance": 0.306742,
           "layer": 2
         }
       ]
     },
     {
       "layer_id": 3,
-      "generated_at": "2026-12-01T01:45:02Z",
+      "generated_at": "2026-12-02T10:39:30Z",
       "connections": [
         {
-          "pair": "C-3-C-8",
-          "resonance": 0.501988,
-          "layer": 3
-        },
-        {
-          "pair": "C-4-C-5",
-          "resonance": 0.207194,
-          "layer": 3
-        },
-        {
           "pair": "C-4-C-6",
-          "resonance": 0.372624,
+          "resonance": 0.406184,
+          "layer": 3
+        },
+        {
+          "pair": "C-1-C-6",
+          "resonance": 0.57182,
+          "layer": 3
+        },
+        {
+          "pair": "C-5-C-7",
+          "resonance": 0.226404,
           "layer": 3
         },
         {
           "pair": "C-1-C-3",
-          "resonance": 0.550978,
+          "resonance": 0.617801,
           "layer": 3
         },
         {
-          "pair": "C-4-C-8",
-          "resonance": 0.162595,
-          "layer": 3
-        },
-        {
-          "pair": "C-3-C-7",
-          "resonance": 0.482881,
-          "layer": 3
-        },
-        {
-          "pair": "C-3-C-4",
-          "resonance": 0.478357,
-          "layer": 3
-        },
-        {
-          "pair": "C-1-C-7",
-          "resonance": 0.195053,
-          "layer": 3
-        },
-        {
-          "pair": "C-6-C-8",
-          "resonance": 0.573944,
-          "layer": 3
-        },
-        {
-          "pair": "C-3-C-6",
-          "resonance": 0.944752,
-          "layer": 3
-        },
-        {
-          "pair": "C-2-C-6",
-          "resonance": 0.571974,
-          "layer": 3
-        },
-        {
-          "pair": "C-1-C-8",
-          "resonance": 0.274873,
+          "pair": "C-4-C-5",
+          "resonance": 0.168978,
           "layer": 3
         }
       ]
